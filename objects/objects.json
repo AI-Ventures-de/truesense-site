@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-30T12:01",
+  "stand": "2026-12-03T19:25",
   "objekte": [
     {
       "id": "rhedaer-strasse-70-33334-guetersloh",
@@ -12,30 +12,6 @@
       "pdf": "objects/rhedaer-strasse-70-33334-guetersloh.pdf",
       "stand": "2026-10-15",
       "quelle": "Rhedaer Straße 70, 33334 Gütersloh/02_Expose_Inserate/Expose_Rhedaer_Strasse_70.pdf"
-    },
-    {
-      "id": "33039-nieheim-marktstrasse-49",
-      "titel": "Zweifamilienhaus",
-      "ort": "33039 Nieheim",
-      "adresse": "Marktstraße 49 · 33039 Nieheim",
-      "preis": "Preis auf Anfrage",
-      "flaeche": "213 m²",
-      "bild": "objects/33039-nieheim-marktstrasse-49.jpg",
-      "pdf": "objects/33039-nieheim-marktstrasse-49.pdf",
-      "stand": "2026-10-12",
-      "quelle": "33039 Nieheim, Marktstraße 49/02_Expose_Inserate/Expose Nieheim Marktstr49 - mit Fotos.pdf"
-    },
-    {
-      "id": "schloss-holte",
-      "titel": "Wohn- und Geschäftshaus",
-      "ort": "33758 Schloß Holte-Stukenbrock",
-      "adresse": "Bahnhofstraße 82 · 33758 Schloß Holte-Stukenbrock",
-      "preis": "Preis auf Anfrage",
-      "flaeche": "509 m²",
-      "bild": "objects/schloss-holte.jpg",
-      "pdf": "objects/schloss-holte.pdf",
-      "stand": "2026-10-12",
-      "quelle": "Schloß Holte/02_Expose_Inserate/Expose Bahnhofstr82 Schloss Holte - mit Fotos.pdf"
     }
   ]
 }
